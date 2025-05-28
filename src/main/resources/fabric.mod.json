@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "alien",
+  "version": "${version}",
+  "name": "AlienPlus",
+  "description": "AlienPlus Client",
+  "authors": [
+    "ItzLuminous",
+    "NotXiguaJerry"
+  ],
+  "accessWidener": "alienPlus.accesswidener",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.stoneEggs.AlienPlus"
+    ]
+  },
+  "mixins": [
+    "alienPlus.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.20.4",
+    "java": ">=17"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}
